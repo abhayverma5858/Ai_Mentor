@@ -84,3 +84,17 @@ The existing architecture already supports Gemini and Groq for several AI workfl
 Before integrating a lightweight open-source model, its performance, output quality, memory requirements, response time and compatibility with existing workflows must be evaluated.
 
 No production-level provider replacement should be made before completing the comparative evaluation and receiving approval.
+
+## 9. Timeout Configuration
+
+Different AI workflows have different timeout settings.
+
+| Workflow | Timeout |
+|---|---:|
+| AI Assistant | 20 seconds |
+| Code Explanation | 60 seconds |
+| Syllabus Generation | 15 seconds |
+| Summary Generation | 30 seconds |
+| AI Service LLM | 60 seconds (default) |
+
+These values are configured at different application layers. Actual runtime values may vary depending on environment configuration.
